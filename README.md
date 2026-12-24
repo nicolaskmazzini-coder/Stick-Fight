@@ -16,6 +16,14 @@ Funciona no computador e no celular, sem instalar nada.
 - **Apresentação**: cena de abertura com falas, câmera dinâmica, replay do nocaute, 6 cenários e música
 - **Gravação** da luta em vídeo
 
+## Palpite e trajes
+
+Antes da luta, aposte moedas fictícias em quem vai vencer: acertando, você recebe o dobro. As moedas liberam os trajes **Dourado**, **Sombrio** e **Cristal**, para todos os lutadores.
+
+![Tela de palpite](imagens/palpite.jpg)
+
+![Trajes para liberar](imagens/trajes.jpg)
+
 ## Modos
 
 | Modo | Como é |
