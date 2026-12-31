@@ -66,3 +66,7 @@ Há ainda troféus, estatísticas, ranking global e progresso salvo na nuvem com
 - **Firebase**: hospedagem, login e banco de dados do ranking
 
 Este repositório é uma vitrine: apresenta o jogo, sem o código-fonte.
+
+## Autor
+
+Nicolas Kirsch Mazzini · [Portfólio](https://portifolio-a251d.web.app)
